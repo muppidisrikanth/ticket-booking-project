@@ -1,0 +1,23 @@
+
+.container{
+  text-align:center;
+}
+
+.seat-grid{
+  display:grid;
+  grid-template-columns:repeat(4,100px);
+  gap:10px;
+  justify-content:center;
+}
+
+.seat{
+  padding:20px;
+  background:green;
+  color:white;
+  border:none;
+  cursor:pointer;
+}
+
+.booked{
+  background:red;
+}
